@@ -24,6 +24,15 @@
 	spell_type = /datum/action/cooldown/spell/pointed/smite
 	category = SPELLBOOK_CATEGORY_OFFENSIVE
 
+/datum/spellbook_entry/disintegrate //You can only get this from the soultapper loadout.
+	name = "Disintegrate"
+	desc = "Charges your hand with unholy energy that violently explodes the next victim you touch."
+	spell_type = /datum/action/cooldown/spell/touch/smite
+	category = SPELLBOOK_CATEGORY_OFFENSIVE
+
+/datum/spellbook_entry/disintegrate/can_be_purchased()
+	return FALSE
+
 /datum/spellbook_entry/summon_simians
 	name = "Summon Simians"
 	desc = "This spell reaches deep into the elemental plane of bananas (the monkey one, not the clown one), and \

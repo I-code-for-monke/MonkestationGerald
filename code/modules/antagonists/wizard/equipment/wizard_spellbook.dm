@@ -243,10 +243,10 @@
 				/datum/spellbook_entry/smite = 1, //monkestation edit: replaced /datum/spellbook_entry/disintegrate
 				/datum/spellbook_entry/jaunt = 2,
 			)
-		if(WIZARD_LOADOUT_MJOLNIR) //(Mjolnir>2, Summon Itemx1>1, Mutate>2, Force Wall>1, Blink>2, tesla>2) = 10
+		if(WIZARD_LOADOUT_MJOLNIR) //(Mjolnir>2, Lightning Bolt>1, Mutate>2, Force Wall>1, Blink>2, tesla>2) = 10
 			wanted_spells = list(
-				/datum/spellbook_entry/summon_mjollnir = 1, //monkestation edit: replaced item/mjollnir with summon_mjollnir
-				/datum/spellbook_entry/summonitem = 1,
+				/datum/spellbook_entry/summon_mjollnir = 1, // This does not need summon item anymore as it got nerfed
+				/datum/spellbook_entry/lightningbolt = 1,
 				/datum/spellbook_entry/mutate = 1,
 				/datum/spellbook_entry/forcewall = 1,
 				/datum/spellbook_entry/blink = 1,
@@ -260,13 +260,14 @@
 				/datum/spellbook_entry/teleport = 1,
 				/datum/spellbook_entry/jaunt = 1,
 			)
-		if(WIZARD_LOADOUT_SOULTAP) //(Soul Tap>1, Smite>2, Flesh to Stone>2, Mindswap>2, Knock>1, Teleport>2) = 10
+		if(WIZARD_LOADOUT_SOULTAP) //(Soul Tap>1, Disintegrate>2, The Traps!>1, Scream For Me>1, Mindswap>2, No Clothes>1, Teleport>2) = 10
 			wanted_spells = list(
 				/datum/spellbook_entry/tap = 1,
-				/datum/spellbook_entry/smite = 1, //monkestation edit: replaced /datum/spellbook_entry/disintegrate, also its funny how bad this loadout is, most likely gonna change it
-				/datum/spellbook_entry/fleshtostone = 1,
+				/datum/spellbook_entry/disintegrate = 1, //OG DISINTEGRATE SPELL IS BACK BABY... but only with soul tapper
+				/datum/spellbook_entry/the_traps = 1,
+				/datum/spellbook_entry/scream_for_me = 1,
 				/datum/spellbook_entry/mindswap = 1,
-				/datum/spellbook_entry/knock = 1,
+				/datum/spellbook_entry/no_clothes = 1, // required because when you mindswap you gotta take your robes off the guy you mindswapped with.
 				/datum/spellbook_entry/teleport = 1,
 			)
 
@@ -279,7 +280,7 @@
 			stack_trace("Wizard Loadout \"[loadout]\" had an non-spellbook_entry type in its wanted spells list. ([entry])")
 			continue
 
-		var/datum/spellbook_entry/to_buy = locate(entry) in entries
+		var/datum/spellbook_entry/to_buy = (locate(entry) in entries) || new entry()
 		if(!istype(to_buy))
 			stack_trace("Wizard Loadout \"[loadout]\" had an invalid entry in its wanted spells list. ([entry])")
 			continue

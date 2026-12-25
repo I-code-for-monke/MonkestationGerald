@@ -426,6 +426,9 @@
 		GLOB.reality_smash_track.add_tracked_mind(owner)
 
 	ADD_TRAIT(our_mob, TRAIT_MANSUS_TOUCHED, REF(src))
+	if(ascended)
+		ADD_TRAIT(our_mob, TRAIT_ALLOW_HERETIC_CASTING, REF(src))
+		ADD_TRAIT(our_mob, TRAIT_NO_CASTING_CLOTHES, REF(src))
 	RegisterSignal(our_mob, COMSIG_LIVING_CULT_SACRIFICED, PROC_REF(on_cult_sacrificed))
 	RegisterSignals(our_mob, list(COMSIG_MOB_BEFORE_SPELL_CAST, COMSIG_MOB_SPELL_ACTIVATED), PROC_REF(on_spell_cast))
 	RegisterSignal(our_mob, COMSIG_USER_ITEM_INTERACTION, PROC_REF(on_item_use))
@@ -451,6 +454,8 @@
 		GLOB.reality_smash_track.remove_tracked_mind(owner)
 
 	REMOVE_TRAIT(our_mob, TRAIT_MANSUS_TOUCHED, REF(src))
+	REMOVE_TRAIT(our_mob, TRAIT_ALLOW_HERETIC_CASTING, REF(src))
+	REMOVE_TRAIT(our_mob, TRAIT_NO_CASTING_CLOTHES, REF(src))
 	UnregisterSignal(
 		our_mob,
 		list(
@@ -544,7 +549,7 @@
 /*
  * Signal proc for [COMSIG_MOB_BEFORE_SPELL_CAST] and [COMSIG_MOB_SPELL_ACTIVATED].
  *
- * Checks if our heretic has [TRAIT_ALLOW_HERETIC_CASTING] or is ascended.
+ * Checks if our heretic has [TRAIT_ALLOW_HERETIC_CASTING].
  * If so, allow them to cast like normal.
  * If not, cancel the cast, and returns [SPELL_CANCEL_CAST].
  */
@@ -556,10 +561,7 @@
 		return
 
 	// If we've got the trait, we don't care
-	if(HAS_TRAIT(source, TRAIT_ALLOW_HERETIC_CASTING))
-		return
-	// All powerful, don't care
-	if(ascended)
+	if(HAS_TRAIT(source, TRAIT_ALLOW_HERETIC_CASTING) || HAS_TRAIT(source, TRAIT_NO_CASTING_CLOTHES))
 		return
 
 	// We shouldn't be able to cast this! Cancel it.

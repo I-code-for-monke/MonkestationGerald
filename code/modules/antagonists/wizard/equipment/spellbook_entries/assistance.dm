@@ -14,6 +14,13 @@
 	category = SPELLBOOK_CATEGORY_ASSISTANCE
 	cost = 1
 
+/datum/spellbook_entry/no_clothes
+	name = "No Clothes!"
+	desc = "Permanently frees you from needing robes, hats or foci to cast your spells."
+	spell_type = /datum/action/cooldown/spell/no_clothes
+	category = SPELLBOOK_CATEGORY_ASSISTANCE
+	cost = 1
+
 /datum/spellbook_entry/shapeshift
 	name = "Wild Shapeshift"
 	desc = "Take on the shape of another for a time to use their natural abilities. Once you've made your choice it cannot be changed."

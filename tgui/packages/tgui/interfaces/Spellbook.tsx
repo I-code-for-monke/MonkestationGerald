@@ -354,7 +354,7 @@ const Loadouts = (props) => {
             author="Jegudiel Worldshaker"
             blurb={multiline`
                 The power of the mighty Mjolnir! Best not to lose it.
-                This loadout has Summon Item, Mutate, Blink, Force Wall,
+                This loadout has Lightning Bolt, Mutate, Blink, Force Wall,
                 Tesla Blast, and Mjolnir. Mutate is your utility in this case:
                 Use it for limited ranged fire and getting out of bad blinks.
               `}
@@ -383,9 +383,15 @@ const Loadouts = (props) => {
             author="Tom the Empty"
             blurb={multiline`
                 Embrace the dark, and tap into your soul.
-                You can recharge very long recharge spells
-                like Ei Nath by jumping into new bodies with
-                Mind Swap and starting Soul Tap anew.
+                Comes with Soul Tap, Disintegrate, The Traps!,
+                Scream For Me, Mind Swap, Teleport,
+                and No Clothes!
+                You will not need your robes anymore with No Clothes!
+                So ditch the pointy hat and surprise the crew by
+                casting in plain clothes.
+                You can recharge long cooldown spells like Disintegrate
+                by jumping into new bodies with Mind Swap and
+                starting Soul Tap anew.
               `}
           />
         </Stack>

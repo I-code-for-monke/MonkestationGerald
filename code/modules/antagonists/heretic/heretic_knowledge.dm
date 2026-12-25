@@ -650,6 +650,8 @@
 
 	var/datum/antagonist/heretic/heretic_datum = GET_HERETIC(user)
 	heretic_datum.ascended = TRUE
+	ADD_TRAIT(user, TRAIT_ALLOW_HERETIC_CASTING, REF(heretic_datum))
+	ADD_TRAIT(user, TRAIT_NO_CASTING_CLOTHES, REF(heretic_datum))
 	heretic_datum.antagpanel_category = "Ascended Heretic"
 	// In case we skipped ritual of knowledge
 	SEND_SIGNAL(heretic_datum, COMSIG_HERETIC_PASSIVE_UPGRADE_FINAL)
