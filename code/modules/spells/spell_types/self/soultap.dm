@@ -2,7 +2,7 @@
 /**
  * SOUL TAP!
  *
- * Trades 20 max health for a refresh on all of your spells.
+ * Trades 10 max health for a refresh on all of your spells.
  * I was considering making it depend on the cooldowns of your spells, but I want to support "Big spell wizard" with this loadout.
  * The two spells that sound most problematic with this is mindswap and lichdom,
  * but soul tap requires clothes for mindswap and lichdom takes your soul.
@@ -21,7 +21,7 @@
 	spell_requirements = SPELL_REQUIRES_NO_ANTIMAGIC //monkestation edit: this spell is never used so im making it robeless
 
 	/// The amount of health we take on tap
-	var/tap_health_taken = 20
+	var/tap_health_taken = 10
 
 /datum/action/cooldown/spell/tap/can_cast_spell(feedback = TRUE)
 	. = ..()

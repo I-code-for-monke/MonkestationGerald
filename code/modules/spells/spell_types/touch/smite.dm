@@ -1,4 +1,4 @@
-/datum/action/cooldown/spell/touch/smite //monkestation note: this has been replaced in-game with a pointed spell of the same name
+/datum/action/cooldown/spell/touch/smite // Only obtainable with the soul tapper and classic wizard loadouts.
 	name = "Disintegrate"
 	desc = "This spell charges your hand with an unholy energy \
 		that can be used to cause a touched victim to violently explode."

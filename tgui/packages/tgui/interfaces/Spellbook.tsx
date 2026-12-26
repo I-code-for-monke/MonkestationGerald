@@ -386,8 +386,8 @@ const Loadouts = (props) => {
                 Comes with Soul Tap, Disintegrate, Time Stop,
                 Mind Swap, Teleport, and No Clothes!
                 Ditch your robes and hat to surprise the crew!
-                Mind Swap bodies to start anew if people are onto you,
-                and keep Soul Tapping.
+                Mind Swap bodies if people are onto you,
+                and keep Soul Tapping away!
               `}
           />
         </Stack>

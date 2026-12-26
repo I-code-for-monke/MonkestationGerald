@@ -14,6 +14,6 @@
 
 /datum/action/cooldown/spell/no_clothes/cast(mob/living/cast_on)
 	. = ..()
-	ADD_TRAIT(cast_on, TRAIT_NO_CASTING_CLOTHES, INNATE_TRAIT)
+	ADD_TRAIT(cast_on.mind, TRAIT_NO_CASTING_CLOTHES, INNATE_TRAIT)
 	to_chat(cast_on, span_notice("You feel your magical power no longer bound to any clothing!"))
 	qdel(src)
