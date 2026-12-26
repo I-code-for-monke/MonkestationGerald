@@ -24,7 +24,7 @@
 	spell_type = /datum/action/cooldown/spell/pointed/smite
 	category = SPELLBOOK_CATEGORY_OFFENSIVE
 
-/datum/spellbook_entry/disintegrate //You can only get this from the soultapper loadout.
+/datum/spellbook_entry/disintegrate //You can only get this from the classic or soultapper loadouts.
 	name = "Disintegrate"
 	desc = "Charges your hand with unholy energy that violently explodes the next victim you touch."
 	spell_type = /datum/action/cooldown/spell/touch/smite

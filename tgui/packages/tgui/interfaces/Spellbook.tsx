@@ -382,16 +382,12 @@ const Loadouts = (props) => {
             loadoutColor="white"
             author="Tom the Empty"
             blurb={multiline`
-                Embrace the dark, and tap into your soul.
-                Comes with Soul Tap, Disintegrate, The Traps!,
-                Scream For Me, Mind Swap, Teleport,
-                and No Clothes!
-                You will not need your robes anymore with No Clothes!
-                So ditch the pointy hat and surprise the crew by
-                casting in plain clothes.
-                You can recharge long cooldown spells like Disintegrate
-                by jumping into new bodies with Mind Swap and
-                starting Soul Tap anew.
+                Embrace the dark and tap into your soul.
+                Comes with Soul Tap, Disintegrate, Time Stop,
+                Mind Swap, Teleport, and No Clothes!
+                Ditch your robes and hat to surprise the crew!
+                Mind Swap bodies to start anew if people are onto you,
+                and keep Soul Tapping.
               `}
           />
         </Stack>

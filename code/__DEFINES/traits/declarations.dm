@@ -324,6 +324,8 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_RECENTLY_BLOCKED_MAGIC "recently_blocked_magic"
 /// The user can do things like use magic staffs without penalty
 #define TRAIT_MAGICALLY_GIFTED "magically_gifted"
+/// Removes the need for casting clothes for wizard spells
+#define TRAIT_NO_CASTING_CLOTHES "no_casting_clothes"
 /// This object innately spawns with fantasy variables already applied (the magical component is given to it on initialize), and thus we never want to give it the component again.
 #define TRAIT_INNATELY_FANTASTICAL_ITEM "innately_fantastical_item"
 #define TRAIT_BLOOD_DEFICIENCY "blood_deficiency"
@@ -1051,8 +1053,6 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_HERETIC_AURA_HIDDEN "heretic_aura_hidden"
 /// Allows heretics to cast their spells.
 #define TRAIT_ALLOW_HERETIC_CASTING "allow_heretic_casting"
-/// Removes the need for casting clothes or foci. Wizards and heretics rejoice!
-#define TRAIT_NO_CASTING_CLOTHES "no_casting_clothes"
 /// Designates a heart as a living heart for a heretic.
 #define TRAIT_LIVING_HEART "living_heart"
 /// Trait given to all participants in a heretic arena

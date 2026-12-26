@@ -1,6 +1,6 @@
 /datum/action/cooldown/spell/no_clothes
 	name = "No Clothes!"
-	desc = "Permanently frees you from needing robes, hats or foci to cast your spells."
+	desc = "Permanently frees you from needing robes or hats to cast your spells."
 	button_icon_state = "spell_default"
 
 	school = SCHOOL_TRANSMUTATION

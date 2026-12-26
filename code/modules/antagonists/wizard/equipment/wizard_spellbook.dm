@@ -236,11 +236,11 @@
 /obj/item/spellbook/proc/wizard_loadout(mob/living/carbon/human/wizard, loadout)
 	var/list/wanted_spells
 	switch(loadout)
-		if(WIZARD_LOADOUT_CLASSIC) //(Fireball>2, MM>2, Smite>2, Jauntx2>4) = 10
+		if(WIZARD_LOADOUT_CLASSIC) //(Fireball>2, MM>2, Disintegrate>2, Jauntx2>4) = 10
 			wanted_spells = list(
 				/datum/spellbook_entry/fireball = 1,
 				/datum/spellbook_entry/magicm = 1,
-				/datum/spellbook_entry/smite = 1, //monkestation edit: replaced /datum/spellbook_entry/disintegrate
+				/datum/spellbook_entry/disintegrate = 1, //BACK TO THE GLORY DAYS
 				/datum/spellbook_entry/jaunt = 2,
 			)
 		if(WIZARD_LOADOUT_MJOLNIR) //(Mjolnir>2, Lightning Bolt>1, Mutate>2, Force Wall>1, Blink>2, tesla>2) = 10
@@ -260,14 +260,13 @@
 				/datum/spellbook_entry/teleport = 1,
 				/datum/spellbook_entry/jaunt = 1,
 			)
-		if(WIZARD_LOADOUT_SOULTAP) //(Soul Tap>1, Disintegrate>2, The Traps!>1, Scream For Me>1, Mindswap>2, No Clothes>1, Teleport>2) = 10
+		if(WIZARD_LOADOUT_SOULTAP) //(Soul Tap>1, Disintegrate>2, Time Stop>2, Mindswap>2, No Clothes>1, Teleport>2) = 10
 			wanted_spells = list(
 				/datum/spellbook_entry/tap = 1,
-				/datum/spellbook_entry/disintegrate = 1, //OG DISINTEGRATE SPELL IS BACK BABY... but only with soul tapper
-				/datum/spellbook_entry/the_traps = 1,
-				/datum/spellbook_entry/scream_for_me = 1,
+				/datum/spellbook_entry/disintegrate = 1, //Also the OG smite is only obtainable through classic or soul tapper loadouts
+				/datum/spellbook_entry/timestop = 1, // NO ESC TIMESTOP + GIB CANCER COMBO YEAHHHHH.
 				/datum/spellbook_entry/mindswap = 1,
-				/datum/spellbook_entry/no_clothes = 1, // required because when you mindswap you gotta take your robes off the guy you mindswapped with.
+				/datum/spellbook_entry/no_clothes = 1, // required because when you mindswap you gotta take your robes off the guy you mindswapped with if you dont have this spell
 				/datum/spellbook_entry/teleport = 1,
 			)
 

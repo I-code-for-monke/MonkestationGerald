@@ -561,7 +561,7 @@
 		return
 
 	// If we've got the trait, we don't care
-	if(HAS_TRAIT(source, TRAIT_ALLOW_HERETIC_CASTING) || HAS_TRAIT(source, TRAIT_NO_CASTING_CLOTHES))
+	if(HAS_TRAIT(source, TRAIT_ALLOW_HERETIC_CASTING))
 		return
 
 	// We shouldn't be able to cast this! Cancel it.
