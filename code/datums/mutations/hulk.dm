@@ -323,6 +323,7 @@
 	mutation_traits = list(
 		TRAIT_HULK,
 		TRAIT_PUSHIMMUNE,
+		TRAIT_RESISTCOLD, // so wizards dont die from casting mutate on themselves.
 		TRAIT_STUNIMMUNE,
 	) // no chunk
 
